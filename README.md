@@ -16,7 +16,7 @@ MatchPlant is an open-source pipeline for automated detection of individual obje
 - Faster R-CNN detection trained on high-resolution, undistorted UAV images
 - Projects detections back onto the orthomosaic to extract digital plant traits
 
-**Website:** [matchplant-dashboard.github.io](https://matchplant-dashboard.github.io) · **Paper:** [Smart Agricultural Technology (2026)](https://doi.org/10.1016/j.atech.2026.102421) · **Dataset:** [Zenodo](https://zenodo.org/records/14856123)
+**Website:** [matchplant-dashboard.github.io](https://matchplant-dashboard.github.io) | **Paper:** [Smart Agricultural Technology (2026)](https://doi.org/10.1016/j.atech.2026.102421) | **Dataset:** [Zenodo](https://zenodo.org/records/14856123)
 
 ## Watch a Dashboard Example
 
