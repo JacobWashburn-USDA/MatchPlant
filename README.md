@@ -176,7 +176,7 @@ for UAV-based single-plant detection and data extraction [Data set]. Zenodo. htt
 
 *USDA-ARS, Plant Genetics Research Unit, Columbia, MO, United States*
 
-Dashboard developed by [Worasit Sangjan](https://worasitsangjan.github.io/).
+Dashboard developed by [Worasit Sangjan](https://worasitsangjan.github.io/)
 
 ## Contact
 
