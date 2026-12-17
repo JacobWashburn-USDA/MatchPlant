@@ -20,9 +20,9 @@ MatchPlant is an open-source pipeline for automated detection of individual obje
 
 ## Watch a Dashboard Example
 
-See how to use the dashboard before installing (2 min 26 sec): the dashboard home, then step-by-step runs of GCP Finder, BBox Drawer, Object Detection Trainer, and Spatial Stats Extractor.
+See how to use the dashboard before installing (2 min 26 sec; also on [YouTube](https://www.youtube.com/watch?v=E4PP8Xsyo1k)): the dashboard home, then step-by-step runs of GCP Finder, BBox Drawer, Object Detection Trainer, and Spatial Stats Extractor.
 
-[![Watch the MatchPlant Dashboard Walkthrough](images/matchplant_dashboard_walkthrough_thumbnail.png)](https://www.youtube.com/watch?v=E4PP8Xsyo1k)
+https://github.com/user-attachments/assets/890a01ff-29d3-4dbc-b7bb-10c7b17b1035
 
 ## Table of Contents
 - [Watch a Dashboard Example](#watch-a-dashboard-example)
